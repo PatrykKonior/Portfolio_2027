@@ -26,3 +26,8 @@
 
 /robots.txt
   Cache-Control: public, max-age=3600
+
+# CV files: short cache so an updated CV shows up quickly; kept out of search results (it holds the phone number).
+/Patryk-Konior-CV-*
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
