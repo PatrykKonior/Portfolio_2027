@@ -677,7 +677,7 @@ export const servicePages = [
             ctaSecondary: "Zobacz realizację",
             facts: [
                 { label: "Siedziba", value: "Chorzów, województwo śląskie" },
-                { label: "Spotkania na miejscu", value: "Katowice, Chorzów, Gliwice, Zabrze, Bytom, Sosnowiec, Tychy" },
+                { label: "Spotkania na miejscu", value: "Katowice, Chorzów, Gliwice, Zabrze, Bytom, Ruda\u00a0Śląska, Siemianowice\u00a0Śląskie, Świętochłowice, Sosnowiec, Tychy" },
                 { label: "Poza Śląskiem", value: "Cała Polska i zagranica, zdalnie" },
             ],
             benefitsLabel: "Dlaczego lokalnie",
@@ -702,7 +702,7 @@ export const servicePages = [
             faqLabel: "Pytania",
             faqTitle: "Częste <em>pytania</em>",
             faq: [
-                { q: "Gdzie możemy się spotkać?", a: "W Twoim biurze w Katowicach, Chorzowie, Gliwicach, Zabrzu, Bytomiu, Sosnowcu, Tychach i innych miastach Śląska, albo online, jeśli tak jest wygodniej." },
+                { q: "Gdzie możemy się spotkać?", a: "W Twoim biurze w Katowicach, Chorzowie, Gliwicach, Zabrzu, Bytomiu, Rudzie\u00a0Śląskiej, Siemianowicach\u00a0Śląskich, Świętochłowicach, Sosnowcu, Tychach i innych miastach Śląska, albo online, jeśli tak jest wygodniej." },
                 { q: "Czy pracujesz z firmami spoza Śląska?", a: "Tak. Z firmami z całej Polski i z zagranicy pracuję zdalnie. Spotkania na miejscu proponuję na terenie Śląska." },
                 { q: "Co możesz dla nas zbudować?", a: "Aplikacje webowe na zamówienie, systemy CRM i panele administracyjne, sklepy internetowe, aplikacje mobilne i desktopowe oraz strony internetowe dla firm." },
                 { q: "Czy pracujesz na fakturę?", a: "Tak. Prowadzę działalność gospodarczą i współpracuję w modelu B2B, na fakturę VAT." },
@@ -726,7 +726,7 @@ export const servicePages = [
             ctaSecondary: "See a case study",
             facts: [
                 { label: "Based in", value: "Chorzów, Silesia, Poland" },
-                { label: "On-site meetings", value: "Katowice, Chorzów, Gliwice, Zabrze, Bytom, Sosnowiec, Tychy" },
+                { label: "On-site meetings", value: "Katowice, Chorzów, Gliwice, Zabrze, Bytom, Ruda\u00a0Śląska, Siemianowice\u00a0Śląskie, Świętochłowice, Sosnowiec, Tychy" },
                 { label: "Beyond Silesia", value: "All of Poland and abroad, remotely" },
             ],
             benefitsLabel: "Why local",
@@ -751,7 +751,7 @@ export const servicePages = [
             faqLabel: "Questions",
             faqTitle: "Frequently asked <em>questions</em>",
             faq: [
-                { q: "Where can we meet?", a: "At your office in Katowice, Chorzów, Gliwice, Zabrze, Bytom, Sosnowiec, Tychy and elsewhere in Silesia, or online if that's easier." },
+                { q: "Where can we meet?", a: "At your office in Katowice, Chorzów, Gliwice, Zabrze, Bytom, Ruda\u00a0Śląska, Siemianowice\u00a0Śląskie, Świętochłowice, Sosnowiec, Tychy and elsewhere in Silesia, or online if that's easier." },
                 { q: "Do you work with companies outside Silesia?", a: "Yes. I work remotely with companies across Poland and abroad. On-site meetings are within Silesia." },
                 { q: "What can you build for us?", a: "Custom web applications, CRM systems and admin panels, online stores, mobile and desktop apps, and business websites." },
                 { q: "Do you invoice as a company?", a: "Yes. I run a registered business in Poland and work B2B, with VAT invoices." },
