@@ -1,0 +1,34 @@
+# Patryk Konior – Full-stack Developer
+
+> Patryk Konior is a full-stack developer based in Chorzów, Silesia, Poland, working as a sole trader (Patryk Konior Programming Services, NIP 6272804661). He builds custom web applications, CRM systems, online stores, mobile and desktop apps, and business websites, for companies in Silesia (on-site meetings) and anywhere remotely. Main stack: JavaScript, TypeScript, React, Node.js; also Svelte, Elixir / Phoenix LiveView, .NET (C#), PostgreSQL, Microsoft SQL Server, Docker. Commercial experience since 2024. Works on B2B contracts. Site in English and Polish.
+
+Contact: patrykkonior4@gmail.com, or the contact form at https://patrykkonior.com/#contact.
+
+## Services (English)
+
+- [Custom web applications](https://patrykkonior.com/en/services/web-applications/): systems, portals and admin panels built with React, Svelte, Node.js, .NET and Elixir, from scoping to launch.
+- [CRM systems](https://patrykkonior.com/en/services/crm-systems/): a custom CRM and admin panel – clients, orders, documents and reports in one place.
+- [Online stores](https://patrykkonior.com/en/services/e-commerce/): custom e-commerce with its own admin panel, payments, price calculators, stock and shipping integrations.
+- [Mobile and desktop apps](https://patrykkonior.com/en/services/mobile-desktop-apps/): iOS, Android (React Native) and Windows (.NET, WPF) apps on one backend with the web app.
+- [Business websites](https://patrykkonior.com/en/services/websites/): fast, modern websites with a unique design, motion, language versions, a contact form and SEO from day one.
+- [Developer in Silesia](https://patrykkonior.com/en/developer-silesia/): on-site meetings in Katowice, Chorzów, Gliwice, Zabrze, Bytom, Ruda Śląska, Siemianowice Śląskie, Świętochłowice, Sosnowiec and Tychy.
+
+## Usługi (polski)
+
+- [Aplikacje webowe na zamówienie](https://patrykkonior.com/uslugi/aplikacje-webowe/): systemy, portale i panele dla firm w React, Svelte, Node.js, .NET i Elixir.
+- [Systemy CRM](https://patrykkonior.com/uslugi/systemy-crm/): CRM i panel administracyjny na zamówienie – klienci, zlecenia, dokumenty i raporty w jednym miejscu.
+- [Sklepy internetowe](https://patrykkonior.com/uslugi/sklepy-internetowe/): sklep z własnym panelem, płatnościami, kalkulatorami cen oraz integracjami z magazynem i wysyłką.
+- [Aplikacje mobilne i desktopowe](https://patrykkonior.com/uslugi/aplikacje-mobilne-i-desktopowe/): iOS, Android i Windows, połączone z jednym backendem i aplikacją webową.
+- [Strony internetowe](https://patrykkonior.com/uslugi/strony-internetowe/): szybkie, nowoczesne strony dla firm, z unikalnym projektem i SEO od pierwszego dnia.
+- [Programista na Śląsku](https://patrykkonior.com/programista-slask/): programista full-stack z Chorzowa, spotkania na miejscu w miastach Śląska.
+
+## About
+
+- [Home page](https://patrykkonior.com/): projects, experience, technical skills and contact (English and Polish, language switch on the page).
+- [CV (English, PDF)](https://patrykkonior.com/Patryk-Konior-CV-EN.pdf)
+- [CV (polski, PDF)](https://patrykkonior.com/Patryk-Konior-CV-PL.pdf)
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/in/patrykkonior/)
+- [GitHub](https://github.com/PatrykKonior)
