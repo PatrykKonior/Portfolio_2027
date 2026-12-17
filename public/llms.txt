@@ -4,6 +4,10 @@
 
 Contact: patrykkonior4@gmail.com, or the contact form at https://patrykkonior.com/#contact.
 
+Po polsku: Patryk Konior to programista full-stack z Chorzowa (Śląsk), prowadzący jednoosobową działalność (Patryk Konior Programming Services, NIP 6272804661). Tworzy na zamówienie aplikacje webowe, systemy CRM, sklepy internetowe, aplikacje mobilne i desktopowe oraz strony internetowe dla firm – na Śląsku ze spotkaniami na miejscu, w całej Polsce i za granicą zdalnie. Główne technologie: JavaScript, TypeScript, React, Node.js; także Svelte, Elixir / Phoenix LiveView, .NET (C#), PostgreSQL, Microsoft SQL Server, Docker. Doświadczenie komercyjne od 2024 roku, współpraca w modelu B2B.
+
+Kontakt: patrykkonior4@gmail.com albo formularz na https://patrykkonior.com/#contact.
+
 ## Services (English)
 
 - [Custom web applications](https://patrykkonior.com/en/services/web-applications/): systems, portals and admin panels built with React, Svelte, Node.js, .NET and Elixir, from scoping to launch.
@@ -22,13 +26,13 @@ Contact: patrykkonior4@gmail.com, or the contact form at https://patrykkonior.co
 - [Strony internetowe](https://patrykkonior.com/uslugi/strony-internetowe/): szybkie, nowoczesne strony dla firm, z unikalnym projektem i SEO od pierwszego dnia.
 - [Programista na Śląsku](https://patrykkonior.com/programista-slask/): programista full-stack z Chorzowa, spotkania na miejscu w miastach Śląska.
 
-## About
+## About / O mnie
 
-- [Home page](https://patrykkonior.com/): projects, experience, technical skills and contact (English and Polish, language switch on the page).
+- [Home page](https://patrykkonior.com/): projects, experience, technical skills and contact (English and Polish, language switch on the page) / strona główna: projekty, doświadczenie, kompetencje i kontakt (przełącznik języka na stronie).
 - [CV (English, PDF)](https://patrykkonior.com/Patryk-Konior-CV-EN.pdf)
 - [CV (polski, PDF)](https://patrykkonior.com/Patryk-Konior-CV-PL.pdf)
 
-## Optional
+## Optional / Dodatkowo
 
 - [LinkedIn](https://www.linkedin.com/in/patrykkonior/)
 - [GitHub](https://github.com/PatrykKonior)
